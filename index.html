@@ -69,6 +69,8 @@ footer a{color:#f2c9bd}
 .wide{overflow-x:auto}
 .wide table{min-width:560px}
 </style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
 
@@ -105,7 +107,9 @@ footer a{color:#f2c9bd}
 <section id="route">
   <h2>Day-by-day route</h2>
   <p class="small">Distances and ride times are estimates. The hotel under each day is the current pick, with one alternate.</p>
-  <ol class="tl">
+  <div class="rm" data-src="route.geojson"></div>
+<noscript><p class="small">The interactive route map needs JavaScript. Route: Milan, Lake Garda, the Dolomites, Stelvio, Gavia, Lake Como and back to Milan.</p></noscript>
+<ol class="tl">
     <li><div class="d">Day 1 · Wed Sep 1</div><h3>Land in Milan (MXP)</h3><p>No riding. Settle in and sleep off the flight. HP Motorrad's rental shop is in San Giuliano Milanese, near the hotel area, and works weekdays at standard hours.</p><div class="stay"><b>Hotel pick:</b> AN Hotel Milano San Donato <span class="alt">· alternate: Santa Barbara Hotel</span></div></li>
     <li><div class="d">Day 2 · Thu Sep 2</div><h3>Pick up the bikes, ride to Lake Garda</h3><p>About 220 km, 4 to 5 hours. Collect the Ducati Multistradas in the morning, then run east past Lake Iseo to Lake Garda, the start of the video's lake country.</p><div class="stay"><b>Night in Riva del Garda:</b> Hotel Luise <span class="alt">· alternate: Ecohotel Primavera</span></div></li>
     <li><div class="d">Day 3 · Fri Sep 3</div><h3>Garda to Canazei</h3><p>About 225 km, 5 hours. Up into the Dolomites over Passo Costalunga, past Lago di Carezza, to the base for the next two nights.</p><div class="stay"><b>Night in Canazei (2 nights):</b> Locanda degli Artisti Art Hotel <span class="alt">· alternate: Hotel Savoia</span></div></li>
@@ -227,5 +231,7 @@ footer a{color:#f2c9bd}
   <div style="margin-top:8px">Sources: <a href="https://www.hpmotorrad.rentals/en/vehicle/ducati-multistrada-v4/" rel="noopener">HP Motorrad Rentals</a> · <a href="https://www.hpmotorrad.rentals/en/terms-and-conditions/" rel="noopener">HP rental terms</a> · <a href="https://www.ducati.com/ww/en/bikes/multistrada/multistrada-v4" rel="noopener">Ducati</a> · <a href="https://www.ducati.com/us/en/experience/ducati-riding-experience/travel-adventures/northern-italy" rel="noopener">Ducati northern Italy route</a> · <a href="https://www.booking.com" rel="noopener">Booking.com</a> · <a href="https://www.aaa.com/vacation/idpf.html" rel="noopener">AAA IDP</a> · <a href="https://prezzi.benzinaitalia.com/stampa" rel="noopener">BenzinaItalia fuel prices</a> · <a href="https://www.italien.de/info/anreise/maut" rel="noopener">Italien.de tolls</a> · <a href="https://www.numbeo.com/cost-of-living/in/Milan" rel="noopener">Numbeo Milan</a> · <a href="https://www.kayak.com/flight-routes/Oklahoma-City-Will-Rogers-World-OKC/Milan-MIL" rel="noopener">Kayak</a> · <a href="https://euroroadrules.eu/en/motorcycle-routes/stelvio-pass-and-gavia-pass/" rel="noopener">EuroRoadRules</a></div>
 </footer>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="map.js"></script>
 </body>
 </html>
